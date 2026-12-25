@@ -1,1 +1,55 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mguard | Trip check-in demo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <strong><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 7v9Q28 25 16 30 4 25 3 16V7Z" fill="#164f47"/><path d="M9 19v-7l7 7 7-7v7" fill="none" stroke="#bdffcc" stroke-width="3" stroke-linejoin="round"/></svg>Mguard</strong>
+    <span>DEMO ONLY</span>
+  </header>
+  <section class="panel">
+    <div class="route">
+      <svg viewBox="0 0 350 152" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <rect width="350" height="152" fill="#d6efdb"/>
+        <path fill="#afd9c4" d="M0 60 60 70 99 0H0ZM250 152l30-70 70 20v50ZM159 68l38-59 56 15-38 53Z"/>
+        <g fill="none" stroke="#f9faf0" stroke-width="6">
+          <path d="M-5 55 350 110M-6 123 350 4M41 0l48 155M256 0l-47 156M312 0l-54 155M114 0l70 155M0 12l360 54M0 82l355 62"/>
+          <path d="M78 160 153-8M-15 151 359 41" stroke-width="12"/>
+        </g>
+        <path d="M-8 44Q82 25 146 105T368 90" stroke="#8dc9cf" stroke-width="19" fill="none"/>
+        <path d="M61 104 129 82 164 95 240 69 282 46" stroke="#164f47" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="61" cy="104" r="8" stroke="#164f47" stroke-width="5" fill="white"/>
+        <path d="M282 51Q250 16 282 12 314 16 282 51" fill="#bd4225"/>
+        <circle cx="282" cy="28" r="6" fill="white"/>
+      </svg>
+      <span>Sample route</span>
+    </div>
+    <div class="content">
+      <h1>Trip check-in</h1>
+      <p>Choose an update to preview it aloud.</p>
+      <div class="options" role="group" aria-label="Trip status">
+        <button aria-pressed="true">Starting</button>
+        <button aria-pressed="false">On my way</button>
+        <button aria-pressed="false">Arrived</button>
+      </div>
+      <label for="language">Message language</label>
+      <select id="language">
+        <option value="en-IN">English</option>
+        <option value="kn-IN">ಕನ್ನಡ (Kannada)</option>
+        <option value="hi-IN">हिन्दी (Hindi)</option>
+      </select>
+      <p id="message" aria-live="polite">I’m starting my trip now.</p>
+      <button id="speak"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9h4l6-5v16l-6-5H3ZM17 9q3 3 0 6M20 5q6 7 0 14"/></svg><span>Read aloud</span></button>
+      <small id="note" role="status">Voice availability depends on your device.</small>
+    </div>
+  </section>
+  <footer>Practice only. No location tracking, messages or emergency calls. Do not rely on this demo for help.</footer>
+</main>
+</body>
+</html>
